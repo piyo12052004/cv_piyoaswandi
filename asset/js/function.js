@@ -437,6 +437,15 @@ function portfolioApp() {
         image: "asset/Sertifikat-PPKMB-PIYO-ASWANDI.jpg",
         url: "https://drive.google.com/file/d/1-JOWn7uw2c3J8RYdP7fKkW89Kfk1ZQys/view?usp=drivesdk",
       },
+      {
+        id: 8,
+        badge: "Kemnaker RI · BBPVP Bekasi",
+        title: "Junior Web Programmer (260 JP)",
+        description:
+          "Certificate of completion issued by the Ministry of Manpower (Kemnaker RI) through BBPVP Bekasi for the 260-hour Junior Web Programmer training program, covering software tools setup, structured programming, debugging, data structures, user interface implementation, and coding best practices.",
+        image: "asset/img-kemenket.png",
+        url: "https://drive.google.com/file/d/114SQBKzMRNUFthbPV4cpLhmp2mONCKLN/view?usp=sharing",
+      },
     ],
 
     nextCertificate() {
