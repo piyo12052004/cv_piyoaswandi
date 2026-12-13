@@ -206,6 +206,39 @@ function portfolioApp() {
           },
         ],
       },
+      {
+        id: 6,
+        category: "project",
+        badge: "Project",
+        badgeColor: "bg-blue-100 text-blue-800",
+        borderColor: "border-t-blue-500",
+        icon: "fa-solid fa-mug-hot",
+        image: "asset/img-app-kopi.jpeg", // sesuaikan jika sudah ada gambarnya
+        hoverColor: "hover:text-blue-400",
+        year: 2026,
+        month: 7,
+        dateLabel: "Jul 2026",
+        title: "CoffeeHunter — Coffee Shop Recommendation",
+        subtitle: "Flask · MySQL · Docker · Nginx · Let's Encrypt",
+        description:
+          "A web-based coffee shop recommendation platform built with Flask and MySQL, containerized using Docker and Docker Compose, and deployed on a Linux VPS with Nginx reverse proxy and Let's Encrypt SSL/TLS.",
+        tech: [
+          "Python",
+          "Flask",
+          "MySQL",
+          "Docker",
+          "Docker Compose",
+          "Nginx",
+          "Linux VPS",
+        ],
+        links: [
+          {
+            label: "Source Code",
+            url: "https://github.com/piyo12052004/coffeeshop-recommendation-frelance",
+            icon: "fa-solid fa-code",
+          },
+        ],
+      },
     ],
 
     get projectItems() {
