@@ -23,13 +23,13 @@
                     },
                     keyframes: {
                         float: {
-                            '0%, 100%': { transform: 'translateY(0px)' },
-                            '50%': { transform: 'translateY(-8px)' }
+                            '0%, 100%': {transform: 'translateY(0px)'},
+                            '50%': {transform: 'translateY(-8px)'}
                         },
                         spotlightMove: {
-                            '0%': { transform: 'translate(-35%, 15%) scale(0.9)', opacity: '0.6' },
-                            '50%': { transform: 'translate(0%, -10%) scale(1.15)', opacity: '0.9' },
-                            '100%': { transform: 'translate(35%, 10%) scale(0.95)', opacity: '0.7' },
+                            '0%': {transform: 'translate(-35%, 15%) scale(0.9)', opacity: '0.6'},
+                            '50%': {transform: 'translate(0%, -10%) scale(1.15)', opacity: '0.9'},
+                            '100%': {transform: 'translate(35%, 10%) scale(0.95)', opacity: '0.7'},
                         }
                     }
                 }
@@ -78,6 +78,7 @@
                     <a href="#skills" class="hover:text-cyan-300 transition">Skills</a>
                     <a href="#projects-section" class="hover:text-cyan-300 transition">Projects & Documentation</a>
                     <a href="#certificates" class="hover:text-cyan-300 transition">Certificates</a>
+                    <a href="#contact" class="hover:text-cyan-300 transition">Contact</a>
                 </div>
 
                 <!-- Right Side: Action Buttons & Hamburger Toggle -->
@@ -140,13 +141,13 @@
         <!-- HERO -->
         <section class="grid lg:grid-cols-[1.45fr_.75fr] gap-8 items-center py-16 sm:py-24">
             <div>
-                <div
+                <!-- <div
                     class="inline-flex items-center gap-2 rounded-full border border-cyan-400/20 bg-cyan-400/5 px-3 py-1.5 text-xs font-mono text-cyan-300 mb-6">
                     <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
                     Available for opportunities
-                </div>
+                </div> -->
 
-                <p class="font-mono text-sm text-slate-500 mb-3 terminal-line">whoami</p>
+                <!-- <p class="font-mono text-sm text-slate-500 mb-3 terminal-line">whoami</p> -->
 
                 <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-white leading-[1.02]">
                     Piyo <span class="gradient-text">Aswandi</span>
@@ -157,9 +158,16 @@
                 </h2>
 
                 <p class="mt-5 max-w-2xl text-slate-400 leading-7">
-                    Building scalable web applications, reliable infrastructure, and automated delivery pipelines.
-                    Focused on Laravel, Vue.js, Docker, Kubernetes, Terraform, and cloud infrastructure.
+                    Full-Stack Web Developer & DevOps Engineer with an Informatics Engineering background, experienced
+                    in web application development and deployments using Docker, Kubernetes, and Linux.
                 </p>
+
+                <div
+                    class="inline-flex items-center gap-2 rounded-full border border-cyan-400/20 bg-cyan-400/5 px-3 py-2 text-xs font-mono text-cyan-300 mt-6">
+                    <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+                    Available for Full-Stack Web & DevOps projects — from app development to Docker, Kubernetes, and
+                    Linux server deployments.
+                </div>
 
                 <div class="flex flex-wrap gap-3 mt-8">
                     <!-- View / Download CV -->
@@ -222,240 +230,701 @@
         <section id="about" class="scroll-mt-28 mb-20">
             <div class="flex items-end justify-between gap-4 mb-6">
                 <div>
-                    <p class="font-mono text-xs text-cyan-400 mb-2">&gt; ABOUT</p>
+                    <!-- <p class="font-mono text-xs text-cyan-400 mb-2">&gt; ABOUT</p> -->
                     <h2 class="text-2xl sm:text-3xl font-bold text-white">About Me</h2>
                 </div>
             </div>
 
-            <div class="glass rounded-3xl p-6 sm:p-8">
+            <div class="glass rounded-3xl p-6 sm:p-8 space-y-4">
                 <p class="text-slate-400 leading-8">
-                    Full-Stack Web Developer with professional experience in developing and maintaining web applications
-                    using Laravel and Vue.js. Currently pursuing a Bachelor's degree at Universitas Pelita Bangsa.
-                    Skilled in database design and optimization, REST API integration, and deploying applications to
-                    Linux servers. Possesses strong analytical and problem-solving skills, adapts quickly to new
-                    technologies, and works effectively both independently and as part of a team.
+                    I am a Full-Stack Web Developer &amp; DevOps Engineer with an Informatics Engineering background and
+                    hands-on experience in web development, containerization, and DevOps. My technical journey grew from
+                    web training and application projects into real-world work maintaining web systems, databases, Linux
+                    servers, Docker, and Kubernetes, while continuing to build cloud experience on AWS and GCP.
                 </p>
 
-                <div class="grid sm:grid-cols-3 gap-4 mt-8">
+                <p class="text-slate-400 leading-8">
+                    Alongside my main work, I also offer freelance services for web application development, custom
+                    information systems, and server deployment, while sharing educational content on web development.
+                </p>
+
+                <p class="text-slate-400 leading-8">
+                    I value teamwork, constructive feedback, and continuous learning, and I am open to opportunities and
+                    collaborations in Full-Stack Web Development as well as DevOps and infrastructure.
+                </p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 pt-4">
                     <div class="rounded-2xl border border-slate-800 bg-slate-950/50 p-4">
-                        <i class="fa-solid fa-code text-cyan-400 mb-3"></i>
-                        <h3 class="font-semibold text-white">Development</h3>
-                        <p class="text-xs text-slate-500 mt-1">Web applications & REST APIs</p>
+                        <i class="fa-solid fa-graduation-cap text-cyan-400 mb-3 block text-base"></i>
+                        <h3 class="font-semibold text-white">Education</h3>
+                        <p class="text-xs text-slate-400 mt-1 leading-relaxed">Informatics Engineering undergraduate
+                            (evening class) &amp; vocational school graduate</p>
                     </div>
 
                     <div class="rounded-2xl border border-slate-800 bg-slate-950/50 p-4">
-                        <i class="fa-solid fa-server text-blue-400 mb-3"></i>
-                        <h3 class="font-semibold text-white">Infrastructure</h3>
-                        <p class="text-xs text-slate-500 mt-1">Linux, Docker & Cloud</p>
+                        <i class="fa-solid fa-server text-blue-400 mb-3 block text-base"></i>
+                        <h3 class="font-semibold text-white">Tech &amp; DevOps</h3>
+                        <p class="text-xs text-slate-400 mt-1 leading-relaxed">Full-Stack Web (Laravel, Vue.js, Nuxt.js,
+                            React) &amp; DevOps (Docker, Kubernetes, Linux) experience</p>
                     </div>
 
                     <div class="rounded-2xl border border-slate-800 bg-slate-950/50 p-4">
-                        <i class="fa-solid fa-gears text-violet-400 mb-3"></i>
-                        <h3 class="font-semibold text-white">Automation</h3>
-                        <p class="text-xs text-slate-500 mt-1">CI/CD & Infrastructure as Code</p>
+                        <i class="fa-solid fa-handshake-angle text-violet-400 mb-3 block text-base"></i>
+                        <h3 class="font-semibold text-white">Work Ethic</h3>
+                        <p class="text-xs text-slate-400 mt-1 leading-relaxed">Open to feedback, teamwork, and
+                            continuous learning</p>
+                    </div>
+
+                    <div class="rounded-2xl border border-slate-800 bg-slate-950/50 p-4">
+                        <i class="fa-solid fa-rocket text-emerald-400 mb-3 block text-base"></i>
+                        <h3 class="font-semibold text-white">Freelance Open</h3>
+                        <p class="text-xs text-slate-400 mt-1 leading-relaxed">Available for freelance web development
+                            &amp; app deployment projects</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="scroll-mt-28 mb-20">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span
+                    class="inline-block font-mono text-xs text-cyan-400 bg-slate-900 border border-slate-800 rounded-full px-3 py-1 mb-3">
+                    Services
+                </span>
+                <h2 class="text-2xl sm:text-3xl font-bold text-white">
+                    Web Applications &amp; Infrastructure Ready to Scale.
+                </h2>
+                <p class="text-slate-400 text-sm sm:text-base mt-3 leading-relaxed">
+                    I help build structured web applications and set up clean, manageable deployment workflows across
+                    servers and cloud environments.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                <div class="glass rounded-2xl border border-slate-800 p-6 flex flex-col justify-between">
+                    <div>
+                        <div
+                            class="w-10 h-10 rounded-xl bg-slate-900 border border-slate-800 flex items-center justify-center text-cyan-400 mb-4">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <h3 class="font-semibold text-white text-base mb-2">Web App Development</h3>
+                        <p class="text-xs sm:text-sm text-slate-400 leading-relaxed mb-4">
+                            Building and maintaining functional web applications and information systems aligned with
+                            user and business workflows.
+                        </p>
+                    </div>
+                    <ul class="text-xs text-slate-400 space-y-1.5 border-t border-slate-800/80 pt-3">
+                        <li>• Backend &amp; frontend (Laravel, Vue.js, Nuxt.js, React)</li>
+                        <li>• Database design (MySQL, PostgreSQL, Redis)</li>
+                        <li>• REST API &amp; payment gateway integration</li>
+                    </ul>
+                </div>
+
+                <div class="glass rounded-2xl border border-slate-800 p-6 flex flex-col justify-between">
+                    <div>
+                        <div
+                            class="w-10 h-10 rounded-xl bg-slate-900 border border-slate-800 flex items-center justify-center text-blue-400 mb-4">
+                            <i class="fa-solid fa-server"></i>
+                        </div>
+                        <h3 class="font-semibold text-white text-base mb-2">Deployment &amp; Containers</h3>
+                        <p class="text-xs sm:text-sm text-slate-400 leading-relaxed mb-4">
+                            Preparing and running web applications on Linux environments for consistent, repeatable
+                            releases.
+                        </p>
+                    </div>
+                    <ul class="text-xs text-slate-400 space-y-1.5 border-t border-slate-800/80 pt-3">
+                        <li>• Linux VPS setup, Nginx &amp; SSL/TLS</li>
+                        <li>• Containerization with Docker &amp; Docker Compose</li>
+                        <li>• Workload migration &amp; management on Kubernetes</li>
+                    </ul>
+                </div>
+
+                <div class="glass rounded-2xl border border-slate-800 p-6 flex flex-col justify-between">
+                    <div>
+                        <div
+                            class="w-10 h-10 rounded-xl bg-slate-900 border border-slate-800 flex items-center justify-center text-violet-400 mb-4">
+                            <i class="fa-solid fa-gears"></i>
+                        </div>
+                        <h3 class="font-semibold text-white text-base mb-2">CI/CD &amp; Cloud</h3>
+                        <p class="text-xs sm:text-sm text-slate-400 leading-relaxed mb-4">
+                            Setting up build/deployment automation and supporting cloud infrastructure exploration based
+                            on project needs.
+                        </p>
+                    </div>
+                    <ul class="text-xs text-slate-400 space-y-1.5 border-t border-slate-800/80 pt-3">
+                        <li>• Git, GitHub &amp; CI/CD automation workflows</li>
+                        <li>• Multi-service &amp; real-time app deployments</li>
+                        <li>• Hands-on exploration &amp; basics on AWS and GCP</li>
+                    </ul>
+                </div>
+
+                <div class="glass rounded-2xl border border-slate-800 p-6 flex flex-col justify-between">
+                    <div>
+                        <div
+                            class="w-10 h-10 rounded-xl bg-slate-900 border border-slate-800 flex items-center justify-center text-emerald-400 mb-4">
+                            <i class="fa-solid fa-wrench"></i>
+                        </div>
+                        <h3 class="font-semibold text-white text-base mb-2">Maintenance &amp; Support</h3>
+                        <p class="text-xs sm:text-sm text-slate-400 leading-relaxed mb-4">
+                            Keeping systems reliable through ongoing fixes, performance tuning, documentation, and user
+                            support.
+                        </p>
+                    </div>
+                    <ul class="text-xs text-slate-400 space-y-1.5 border-t border-slate-800/80 pt-3">
+                        <li>• Troubleshooting, bug fixes &amp; ticket resolution</li>
+                        <li>• Database query optimization &amp; stability</li>
+                        <li>• Technical documentation &amp; user onboarding</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="scroll-mt-28 mb-20">
+            <div class="flex items-end justify-between gap-4 mb-6">
+                <div>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-white">Education &amp; Training</h2>
+                </div>
+            </div>
+
+            <!-- Academic Education -->
+            <div class="mb-10">
+                <div class="flex items-center gap-2 mb-4">
+                    <i class="fa-solid fa-graduation-cap text-cyan-400 text-sm"></i>
+                    <h3 class="text-sm font-mono uppercase tracking-wider text-slate-300">Academic Education</h3>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                    <div class="glass rounded-2xl border border-slate-800 p-6">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                            <span class="font-mono text-xs text-cyan-400">2026 – 2030 (Expected)</span>
+                            <span
+                                class="text-xs text-slate-400 bg-slate-900 border border-slate-800 rounded-full px-3 py-1">
+                                Evening Class
+                            </span>
+                        </div>
+                        <h4 class="text-lg font-semibold text-white">Universitas Pelita Bangsa</h4>
+                        <p class="text-sm text-cyan-300/90 mt-1">Bachelor of Informatics Engineering (S1 Teknik
+                            Informatika)</p>
+                        <p class="text-xs sm:text-sm text-slate-400 mt-3 leading-relaxed">
+                            Pursuing an undergraduate degree in Informatics Engineering while working in web development
+                            and infrastructure.
+                        </p>
+                    </div>
+
+                    <div class="glass rounded-2xl border border-slate-800 p-6">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                            <span class="font-mono text-xs text-blue-400">Jun 2019 – Jun 2022 · Completed</span>
+                            <div class="flex flex-wrap items-center gap-2">
+                                <span
+                                    class="text-xs text-slate-400 bg-slate-900 border border-slate-800 rounded-full px-3 py-1">
+                                    Vocational High School
+                                </span>
+                                <span
+                                    class="text-xs text-slate-300 bg-slate-900 border border-slate-800 rounded-full px-3 py-1">
+                                    Final Score: 82.64
+                                </span>
+                            </div>
+                        </div>
+                        <h4 class="text-lg font-semibold text-white">SMK Binakarya Mandiri 1</h4>
+                        <p class="text-sm text-blue-300/90 mt-1">Motorcycle Business Engineering (Teknik Bisnis Sepeda
+                            Motor)</p>
+                        <p class="text-xs sm:text-sm text-slate-400 mt-3 leading-relaxed">
+                            Earned a competency certificate (Sertifikat Uji Kompetensi) and completed an internship
+                            (PKL) as a helper at Duta Hita Jaya, building practical discipline, technical
+                            troubleshooting habits, and structured problem-solving skills before moving into software
+                            development and DevOps.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Non-Academic Education & Training -->
+            <div>
+                <div class="flex items-center gap-2 mb-4">
+                    <i class="fa-solid fa-certificate text-emerald-400 text-sm"></i>
+                    <h3 class="text-sm font-mono uppercase tracking-wider text-slate-300">Non-Academic Education &amp;
+                        Training</h3>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                    <div class="glass rounded-2xl border border-slate-800 p-6">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                            <span class="font-mono text-xs text-cyan-400">Aug 2024 · Vocational Training</span>
+                            <span
+                                class="text-xs text-emerald-300 bg-slate-900 border border-emerald-800/60 rounded-full px-3 py-1">
+                                Competency Certificate
+                            </span>
+                        </div>
+                        <h4 class="text-lg font-semibold text-white">Junior Web Developer</h4>
+                        <p class="text-sm text-cyan-300/90 mt-1">BBPVP Bekasi (Balai Besar Pelatihan Vokasi dan
+                            Produktivitas)</p>
+                        <p class="text-xs sm:text-sm text-slate-400 mt-3 leading-relaxed">
+                            Completed intensive vocational web development training and earned a competency certificate
+                            covering PHP, CSS, Laravel, and MySQL, along with practical web application development.
+                        </p>
+                    </div>
+
+                    <div class="glass rounded-2xl border border-slate-800 p-6">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                            <span class="font-mono text-xs text-violet-400">Online Course · Udemy</span>
+                            <span
+                                class="text-xs text-emerald-300 bg-slate-900 border border-emerald-800/60 rounded-full px-3 py-1">
+                                Certificate of Completion
+                            </span>
+                        </div>
+                        <h4 class="text-lg font-semibold text-white">AWS EKS Kubernetes-Masterclass | DevOps,
+                            Microservices</h4>
+                        <p class="text-sm text-violet-300/90 mt-1">Udemy</p>
+                        <p class="text-xs sm:text-sm text-slate-400 mt-3 leading-relaxed">
+                            Completed hands-on training and earned a certificate covering Amazon EKS cluster management,
+                            Kubernetes workloads, DevOps workflows, and microservices deployment.
+                        </p>
+                    </div>
+
+                    <div class="glass rounded-2xl border border-slate-800 p-6">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                            <span class="font-mono text-xs text-amber-400">Cloud Training · AWS Skill Builder</span>
+                            <span
+                                class="text-xs text-emerald-300 bg-slate-900 border border-emerald-800/60 rounded-full px-3 py-1">
+                                Completion Certificate
+                            </span>
+                        </div>
+                        <h4 class="text-lg font-semibold text-white">AWS Cloud Practitioner Essentials</h4>
+                        <p class="text-sm text-amber-300/90 mt-1">AWS Training &amp; Certification</p>
+                        <p class="text-xs sm:text-sm text-slate-400 mt-3 leading-relaxed">
+                            Completed foundational cloud training via AWS Skill Builder and earned a certificate
+                            covering core AWS services, cloud architecture principles, security, and billing
+                            fundamentals.
+                        </p>
                     </div>
                 </div>
             </div>
         </section>
 
         <!-- ================= SKILLS (section sendiri) ================= -->
-        <section id="skills" class="scroll-mt-28 mb-20">
-            <p class="font-mono text-xs text-cyan-400 mb-2">&gt; Skills</p>
+        <section id="skills" x-data="{ activeFilter: 'all' }" class="scroll-mt-28 mb-20">
+            <!-- Section Header -->
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span
+                    class="inline-block font-mono text-xs text-cyan-400 bg-slate-900 border border-slate-800 rounded-full px-3 py-1 mb-3">
+                    Skills
+                </span>
+                <h2 class="text-2xl sm:text-3xl font-bold text-white">
+                    Technologies &amp; Tools I Work With
+                </h2>
+                <p class="text-slate-400 text-sm sm:text-base mt-3 leading-relaxed">
+                    A curated overview of the frameworks, databases, containers, and cloud tools I use across full-stack
+                    web development and DevOps workflows.
+                </p>
+            </div>
 
             <div
-                class="relative overflow-hidden rounded-[2rem] border border-slate-800/80 bg-slate-900/60 backdrop-blur-xl p-4 sm:p-6 lg:p-8">
+                class="relative overflow-hidden rounded-[2rem] border border-slate-800/80 bg-slate-900/60 backdrop-blur-xl p-5 sm:p-8">
                 <div
-                    class="pointer-events-none absolute -top-24 -right-24 w-64 h-64 rounded-full bg-blue-500/10 blur-3xl">
+                    class="pointer-events-none absolute -top-24 -right-24 w-64 h-64 rounded-full bg-cyan-500/10 blur-3xl">
                 </div>
                 <div
                     class="pointer-events-none absolute -bottom-24 -left-24 w-64 h-64 rounded-full bg-violet-500/10 blur-3xl">
                 </div>
 
-                <!-- Tab Controls -->
-                <div class="relative flex justify-center">
-                    <div
-                        class="inline-flex max-w-full flex-wrap justify-center gap-1.5 sm:gap-2 rounded-2xl bg-slate-950/50 p-1.5 backdrop-blur-md">
-                        <button type="button"
-                            class="slide-button group inline-flex items-center gap-2 rounded-xl px-3.5 sm:px-4 py-2.5 text-xs sm:text-sm font-medium transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md"
-                            :class="{ 'active': activeSlide === 'development' }" @click="activeSlide = 'development'">
-                            <i class="fa-solid fa-code text-blue-500"></i>
-                            <span>Development</span>
-                        </button>
+                <!-- Filter Tabs -->
+                <div class="relative flex flex-wrap justify-center gap-2 mb-8">
+                    <button type="button" @click="activeFilter = 'all'"
+                        :class="activeFilter === 'all' ? 'bg-cyan-500/15 text-cyan-300 border-cyan-500/50' : 'bg-slate-950/60 text-slate-400 border-slate-800 hover:text-white'"
+                        class="inline-flex items-center gap-2 rounded-xl border px-3.5 py-2 text-xs sm:text-sm font-medium transition-all">
+                        <i class="fa-solid fa-layer-group text-cyan-400"></i>
+                        <span>All</span>
+                    </button>
 
-                        <button type="button"
-                            class="slide-button group inline-flex items-center gap-2 rounded-xl px-3.5 sm:px-4 py-2.5 text-xs sm:text-sm font-medium transition-all duration-300 hover:-translate-y-0.5"
-                            :class="{ 'active': activeSlide === 'database' }" @click="activeSlide = 'database'">
-                            <i class="fa-solid fa-database text-emerald-500"></i>
-                            <span>Database</span>
-                        </button>
+                    <button type="button" @click="activeFilter = 'development'"
+                        :class="activeFilter === 'development' ? 'bg-blue-500/15 text-blue-300 border-blue-500/50' : 'bg-slate-950/60 text-slate-400 border-slate-800 hover:text-white'"
+                        class="inline-flex items-center gap-2 rounded-xl border px-3.5 py-2 text-xs sm:text-sm font-medium transition-all">
+                        <i class="fa-solid fa-code text-blue-400"></i>
+                        <span>Web Development</span>
+                    </button>
 
-                        <button type="button"
-                            class="slide-button group inline-flex items-center gap-2 rounded-xl px-3.5 sm:px-4 py-2.5 text-xs sm:text-sm font-medium transition-all duration-300 hover:-translate-y-0.5"
-                            :class="{ 'active': activeSlide === 'devops' }" @click="activeSlide = 'devops'">
-                            <i class="fa-solid fa-cloud text-violet-500"></i>
-                            <span>DevOps & Cloud</span>
-                        </button>
+                    <button type="button" @click="activeFilter = 'database'"
+                        :class="activeFilter === 'database' ? 'bg-emerald-500/15 text-emerald-300 border-emerald-500/50' : 'bg-slate-950/60 text-slate-400 border-slate-800 hover:text-white'"
+                        class="inline-flex items-center gap-2 rounded-xl border px-3.5 py-2 text-xs sm:text-sm font-medium transition-all">
+                        <i class="fa-solid fa-database text-emerald-400"></i>
+                        <span>Databases</span>
+                    </button>
 
-                        <button type="button"
-                            class="slide-button group inline-flex items-center gap-2 rounded-xl px-3.5 sm:px-4 py-2.5 text-xs sm:text-sm font-medium transition-all duration-300 hover:-translate-y-0.5"
-                            :class="{ 'active': activeSlide === 'infrastructure' }"
-                            @click="activeSlide = 'infrastructure'">
-                            <i class="fa-solid fa-server text-orange-500"></i>
-                            <span class="hidden sm:inline">Infrastructure & Monitoring</span>
-                            <span class="sm:hidden">Infrastructure</span>
-                        </button>
-                    </div>
+                    <button type="button" @click="activeFilter = 'devops'"
+                        :class="activeFilter === 'devops' ? 'bg-violet-500/15 text-violet-300 border-violet-500/50' : 'bg-slate-950/60 text-slate-400 border-slate-800 hover:text-white'"
+                        class="inline-flex items-center gap-2 rounded-xl border px-3.5 py-2 text-xs sm:text-sm font-medium transition-all">
+                        <i class="fa-brands fa-docker text-violet-400"></i>
+                        <span>Containers &amp; CI/CD</span>
+                    </button>
+
+                    <button type="button" @click="activeFilter = 'infrastructure'"
+                        :class="activeFilter === 'infrastructure' ? 'bg-amber-500/15 text-amber-300 border-amber-500/50' : 'bg-slate-950/60 text-slate-400 border-slate-800 hover:text-white'"
+                        class="inline-flex items-center gap-2 rounded-xl border px-3.5 py-2 text-xs sm:text-sm font-medium transition-all">
+                        <i class="fa-solid fa-server text-amber-400"></i>
+                        <span>Server &amp; Cloud</span>
+                    </button>
                 </div>
 
-                <!-- Slides -->
-                <div class="relative mt-6 sm:mt-8">
-                    <!-- Development Slide -->
-                    <div x-show="activeSlide === 'development'" x-transition
-                        class="min-h-[420px] overflow-hidden rounded-3xl border border-slate-800 bg-slate-950/50 p-5 sm:p-8">
-                        <div class="grid grid-cols-1 md:grid-cols-2 items-center gap-6 lg:gap-12">
-                            <div class="order-2 md:order-1 text-left">
-                                <div class="mb-5">
-                                    <div
-                                        class="mb-3 inline-flex items-center gap-2 rounded-full border border-blue-900/60 bg-blue-500/10 px-3 py-1.5 text-xs font-medium text-blue-400">
-                                        <span class="h-1.5 w-1.5 rounded-full bg-blue-500"></span>
-                                        Development
-                                    </div>
-                                    <h3 class="text-xl sm:text-2xl font-bold tracking-tight text-white">Languages &
-                                        Tools</h3>
-                                    <p class="mt-2 max-w-md text-sm leading-6 text-slate-400">Technologies used to build
-                                        modern, scalable web applications.</p>
-                                </div>
-                                <div class="flex flex-wrap gap-2">
-                                    <span class="skill"><i class="fa-brands fa-laravel text-red-500"></i> Laravel</span>
-                                    <span class="skill"><i class="fa-solid fa-server text-green-500"></i> NestJS</span>
-                                    <span class="skill"><i class="fa-brands fa-vuejs text-emerald-500"></i>
-                                        Vue.js</span>
-                                    <span class="skill"><i class="fa-solid fa-layer-group text-green-500"></i>
-                                        Nuxt.js</span>
-                                    <span class="skill"><i class="fa-brands fa-js text-yellow-500"></i>
-                                        JavaScript</span>
-                                    <span class="skill"><i class="fa-solid fa-code text-blue-500"></i> TypeScript</span>
-                                    <span class="skill"><i class="fa-brands fa-php text-indigo-500"></i> PHP</span>
-                                    <span class="skill"><i class="fa-solid fa-wind text-cyan-500"></i> Tailwind
-                                        CSS</span>
-                                </div>
-                            </div>
-                            <div class="order-1 md:order-2 relative w-full h-[280px] sm:h-[340px]">
-                                <div class="absolute inset-8 rounded-full bg-blue-500/10 blur-3xl"></div>
-                                <model-viewer src="asset/model/voxel_web_development.glb" alt="Voxel Web Development"
-                                    camera-controls auto-rotate shadow-intensity="1" exposure="1"
-                                    interaction-prompt="none" style="width: 100%; height: 100%;"></model-viewer>
-                            </div>
-                        </div>
+                <!-- Skills Grid -->
+                <div class="relative grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3.5">
+                    <!-- Web Development -->
+                    <div x-show="activeFilter === 'all' || activeFilter === 'development'" x-transition
+                        class="group rounded-2xl border border-slate-800 bg-slate-950/60 p-4 flex flex-col items-center justify-center text-center hover:border-blue-500/40 transition-all">
+                        <i
+                            class="fa-brands fa-laravel text-2xl text-red-500 mb-2.5 group-hover:scale-110 transition-transform"></i>
+                        <span class="text-xs sm:text-sm font-medium text-slate-200">Laravel</span>
+                        <span class="text-[11px] text-slate-500 mt-0.5">Backend</span>
                     </div>
 
-                    <!-- Database Slide -->
-                    <div x-show="activeSlide === 'database'" x-transition
-                        class="min-h-[420px] overflow-hidden rounded-3xl border border-slate-800 bg-slate-950/50 p-5 sm:p-8">
-                        <div class="grid grid-cols-1 md:grid-cols-2 items-center gap-6 lg:gap-12">
-                            <div class="order-1 relative w-full h-[280px] sm:h-[340px]">
-                                <div class="absolute inset-8 rounded-full bg-emerald-500/10 blur-3xl"></div>
-                                <model-viewer src="asset/model/database_l.glb" alt="Database" camera-controls
-                                    auto-rotate shadow-intensity="1" exposure="1" interaction-prompt="none"
-                                    style="width: 100%; height: 100%;"></model-viewer>
-                            </div>
-                            <div class="order-2 text-left">
-                                <div class="mb-5">
-                                    <div
-                                        class="mb-3 inline-flex items-center gap-2 rounded-full border border-emerald-900/60 bg-emerald-500/10 px-3 py-1.5 text-xs font-medium text-emerald-400">
-                                        <span class="h-1.5 w-1.5 rounded-full bg-emerald-500"></span>
-                                        Database
-                                    </div>
-                                    <h3 class="text-xl sm:text-2xl font-bold tracking-tight text-white">Database
-                                        Technologies</h3>
-                                    <p class="mt-2 max-w-md text-sm leading-6 text-slate-400">Relational and NoSQL
-                                        databases engineered for applications across diverse scales.</p>
-                                </div>
-                                <div class="flex flex-wrap gap-2">
-                                    <span class="skill"><i class="fa-solid fa-database text-blue-500"></i> MySQL</span>
-                                    <span class="skill"><i class="fa-solid fa-database text-indigo-500"></i>
-                                        PostgreSQL</span>
-                                    <span class="skill"><i class="fa-solid fa-leaf text-green-500"></i> MongoDB</span>
-                                </div>
-                            </div>
-                        </div>
+                    <div x-show="activeFilter === 'all' || activeFilter === 'development'" x-transition
+                        class="group rounded-2xl border border-slate-800 bg-slate-950/60 p-4 flex flex-col items-center justify-center text-center hover:border-blue-500/40 transition-all">
+                        <i
+                            class="fa-brands fa-php text-2xl text-indigo-400 mb-2.5 group-hover:scale-110 transition-transform"></i>
+                        <span class="text-xs sm:text-sm font-medium text-slate-200">PHP</span>
+                        <span class="text-[11px] text-slate-500 mt-0.5">Language</span>
                     </div>
 
-                    <!-- DevOps Slide -->
-                    <div x-show="activeSlide === 'devops'" x-transition
-                        class="min-h-[420px] overflow-hidden rounded-3xl border border-slate-800 bg-slate-950/50 p-5 sm:p-8">
-                        <div class="grid grid-cols-1 md:grid-cols-2 items-center gap-6 lg:gap-12">
-                            <div class="order-2 md:order-1 text-left">
-                                <div class="mb-5">
-                                    <div
-                                        class="mb-3 inline-flex items-center gap-2 rounded-full border border-violet-900/60 bg-violet-500/10 px-3 py-1.5 text-xs font-medium text-violet-400">
-                                        <span class="h-1.5 w-1.5 rounded-full bg-violet-500"></span>
-                                        DevOps & Cloud
-                                    </div>
-                                    <h3 class="text-xl sm:text-2xl font-bold tracking-tight text-white">DevOps & Cloud
-                                    </h3>
-                                    <p class="mt-2 max-w-md text-sm leading-6 text-slate-400">Tools for
-                                        containerization, automation, CI/CD, cloud computing, and infrastructure as
-                                        code.</p>
-                                </div>
-                                <div class="flex flex-wrap gap-2">
-                                    <span class="skill"><i class="fa-brands fa-docker text-blue-500"></i> Docker</span>
-                                    <span class="skill"><i class="fa-solid fa-box text-blue-500"></i> Docker
-                                        Compose</span>
-                                    <span class="skill"><i class="fa-solid fa-gears text-red-500"></i> Jenkins</span>
-                                    <span class="skill"><i class="fa-brands fa-github text-white"></i> GitHub
-                                        Actions</span>
-                                    <span class="skill"><i class="fa-brands fa-gitlab text-orange-500"></i> GitLab
-                                        CI/CD</span>
-                                    <span class="skill"><i class="fa-solid fa-cubes text-purple-500"></i>
-                                        Terraform</span>
-                                    <span class="skill"><i class="fa-brands fa-google text-blue-500"></i> GCP</span>
-                                    <span class="skill"><i class="fa-brands fa-aws text-orange-500"></i> AWS</span>
-                                    <span class="skill"><i class="fa-brands fa-linux text-white"></i> Linux</span>
-                                </div>
-                            </div>
-                            <div class="order-1 md:order-2 relative w-full h-[280px] sm:h-[340px]">
-                                <div class="absolute inset-8 rounded-full bg-violet-500/10 blur-3xl"></div>
-                                <model-viewer src="asset/model/clouds.glb" alt="DevOps and Cloud" camera-controls
-                                    auto-rotate shadow-intensity="1" exposure="1" interaction-prompt="none"
-                                    style="width: 100%; height: 100%;"></model-viewer>
-                            </div>
-                        </div>
+                    <div x-show="activeFilter === 'all' || activeFilter === 'development'" x-transition
+                        class="group rounded-2xl border border-slate-800 bg-slate-950/60 p-4 flex flex-col items-center justify-center text-center hover:border-blue-500/40 transition-all">
+                        <i
+                            class="fa-brands fa-vuejs text-2xl text-emerald-400 mb-2.5 group-hover:scale-110 transition-transform"></i>
+                        <span class="text-xs sm:text-sm font-medium text-slate-200">Vue.js</span>
+                        <span class="text-[11px] text-slate-500 mt-0.5">Frontend</span>
                     </div>
 
-                    <!-- Infrastructure Slide -->
-                    <div x-show="activeSlide === 'infrastructure'" x-transition
-                        class="min-h-[420px] overflow-hidden rounded-3xl border border-slate-800 bg-slate-950/50 p-5 sm:p-8">
-                        <div class="grid grid-cols-1 md:grid-cols-2 items-center gap-6 lg:gap-12">
-                            <div class="order-1 relative w-full h-[280px] sm:h-[340px]">
-                                <div class="absolute inset-8 rounded-full bg-orange-500/10 blur-3xl"></div>
-                                <model-viewer src="asset/model/sci_fi_monitor.glb" alt="Infrastructure and Monitoring"
-                                    camera-controls auto-rotate shadow-intensity="1" exposure="1"
-                                    interaction-prompt="none" style="width: 100%; height: 100%;"></model-viewer>
+                    <div x-show="activeFilter === 'all' || activeFilter === 'development'" x-transition
+                        class="group rounded-2xl border border-slate-800 bg-slate-950/60 p-4 flex flex-col items-center justify-center text-center hover:border-blue-500/40 transition-all">
+                        <i
+                            class="fa-solid fa-layer-group text-2xl text-green-400 mb-2.5 group-hover:scale-110 transition-transform"></i>
+                        <span class="text-xs sm:text-sm font-medium text-slate-200">Nuxt.js</span>
+                        <span class="text-[11px] text-slate-500 mt-0.5">Frontend</span>
+                    </div>
+
+                    <div x-show="activeFilter === 'all' || activeFilter === 'development'" x-transition
+                        class="group rounded-2xl border border-slate-800 bg-slate-950/60 p-4 flex flex-col items-center justify-center text-center hover:border-blue-500/40 transition-all">
+                        <i
+                            class="fa-brands fa-react text-2xl text-cyan-400 mb-2.5 group-hover:scale-110 transition-transform"></i>
+                        <span class="text-xs sm:text-sm font-medium text-slate-200">React</span>
+                        <span class="text-[11px] text-slate-500 mt-0.5">Frontend</span>
+                    </div>
+
+                    <div x-show="activeFilter === 'all' || activeFilter === 'development'" x-transition
+                        class="group rounded-2xl border border-slate-800 bg-slate-950/60 p-4 flex flex-col items-center justify-center text-center hover:border-blue-500/40 transition-all">
+                        <i
+                            class="fa-brands fa-js text-2xl text-yellow-400 mb-2.5 group-hover:scale-110 transition-transform"></i>
+                        <span class="text-xs sm:text-sm font-medium text-slate-200">JavaScript</span>
+                        <span class="text-[11px] text-slate-500 mt-0.5">Language</span>
+                    </div>
+
+                    <div x-show="activeFilter === 'all' || activeFilter === 'development'" x-transition
+                        class="group rounded-2xl border border-slate-800 bg-slate-950/60 p-4 flex flex-col items-center justify-center text-center hover:border-blue-500/40 transition-all">
+                        <i
+                            class="fa-solid fa-code text-2xl text-blue-400 mb-2.5 group-hover:scale-110 transition-transform"></i>
+                        <span class="text-xs sm:text-sm font-medium text-slate-200">TypeScript</span>
+                        <span class="text-[11px] text-slate-500 mt-0.5">Language</span>
+                    </div>
+
+                    <!-- <div x-show="activeFilter === 'all' || activeFilter === 'development'" x-transition
+                        class="group rounded-2xl border border-slate-800 bg-slate-950/60 p-4 flex flex-col items-center justify-center text-center hover:border-blue-500/40 transition-all">
+                        <i
+                            class="fa-brands fa-python text-2xl text-sky-400 mb-2.5 group-hover:scale-110 transition-transform"></i>
+                        <span class="text-xs sm:text-sm font-medium text-slate-200">Python (Flask)</span>
+                        <span class="text-[11px] text-slate-500 mt-0.5">Backend</span>
+                    </div> -->
+
+                    <div x-show="activeFilter === 'all' || activeFilter === 'development'" x-transition
+                        class="group rounded-2xl border border-slate-800 bg-slate-950/60 p-4 flex flex-col items-center justify-center text-center hover:border-blue-500/40 transition-all">
+                        <i
+                            class="fa-solid fa-wind text-2xl text-cyan-400 mb-2.5 group-hover:scale-110 transition-transform"></i>
+                        <span class="text-xs sm:text-sm font-medium text-slate-200">Tailwind CSS</span>
+                        <span class="text-[11px] text-slate-500 mt-0.5">UI Styling</span>
+                    </div>
+
+                    <div x-show="activeFilter === 'all' || activeFilter === 'development'" x-transition
+                        class="group rounded-2xl border border-slate-800 bg-slate-950/60 p-4 flex flex-col items-center justify-center text-center hover:border-blue-500/40 transition-all">
+                        <i
+                            class="fa-brands fa-bootstrap text-2xl text-purple-400 mb-2.5 group-hover:scale-110 transition-transform"></i>
+                        <span class="text-xs sm:text-sm font-medium text-slate-200">Bootstrap</span>
+                        <span class="text-[11px] text-slate-500 mt-0.5">UI Styling</span>
+                    </div>
+
+                    <!-- Databases -->
+                    <div x-show="activeFilter === 'all' || activeFilter === 'database'" x-transition
+                        class="group rounded-2xl border border-slate-800 bg-slate-950/60 p-4 flex flex-col items-center justify-center text-center hover:border-emerald-500/40 transition-all">
+                        <i
+                            class="fa-solid fa-database text-2xl text-blue-400 mb-2.5 group-hover:scale-110 transition-transform"></i>
+                        <span class="text-xs sm:text-sm font-medium text-slate-200">MySQL</span>
+                        <span class="text-[11px] text-slate-500 mt-0.5">Relational DB</span>
+                    </div>
+
+                    <div x-show="activeFilter === 'all' || activeFilter === 'database'" x-transition
+                        class="group rounded-2xl border border-slate-800 bg-slate-950/60 p-4 flex flex-col items-center justify-center text-center hover:border-emerald-500/40 transition-all">
+                        <i
+                            class="fa-solid fa-database text-2xl text-indigo-400 mb-2.5 group-hover:scale-110 transition-transform"></i>
+                        <span class="text-xs sm:text-sm font-medium text-slate-200">PostgreSQL</span>
+                        <span class="text-[11px] text-slate-500 mt-0.5">Relational DB</span>
+                    </div>
+
+                    <div x-show="activeFilter === 'all' || activeFilter === 'database'" x-transition
+                        class="group rounded-2xl border border-slate-800 bg-slate-950/60 p-4 flex flex-col items-center justify-center text-center hover:border-emerald-500/40 transition-all">
+                        <i
+                            class="fa-solid fa-bolt text-2xl text-red-400 mb-2.5 group-hover:scale-110 transition-transform"></i>
+                        <span class="text-xs sm:text-sm font-medium text-slate-200">Redis</span>
+                        <span class="text-[11px] text-slate-500 mt-0.5">Cache / Queue</span>
+                    </div>
+
+                    <div x-show="activeFilter === 'all' || activeFilter === 'database'" x-transition
+                        class="group rounded-2xl border border-slate-800 bg-slate-950/60 p-4 flex flex-col items-center justify-center text-center hover:border-emerald-500/40 transition-all">
+                        <i
+                            class="fa-solid fa-leaf text-2xl text-emerald-400 mb-2.5 group-hover:scale-110 transition-transform"></i>
+                        <span class="text-xs sm:text-sm font-medium text-slate-200">MongoDB</span>
+                        <span class="text-[11px] text-slate-500 mt-0.5">NoSQL DB</span>
+                    </div>
+
+                    <!-- Containers & CI/CD -->
+                    <div x-show="activeFilter === 'all' || activeFilter === 'devops'" x-transition
+                        class="group rounded-2xl border border-slate-800 bg-slate-950/60 p-4 flex flex-col items-center justify-center text-center hover:border-violet-500/40 transition-all">
+                        <i
+                            class="fa-brands fa-docker text-2xl text-sky-400 mb-2.5 group-hover:scale-110 transition-transform"></i>
+                        <span class="text-xs sm:text-sm font-medium text-slate-200">Docker</span>
+                        <span class="text-[11px] text-slate-500 mt-0.5">Containers</span>
+                    </div>
+
+                    <div x-show="activeFilter === 'all' || activeFilter === 'devops'" x-transition
+                        class="group rounded-2xl border border-slate-800 bg-slate-950/60 p-4 flex flex-col items-center justify-center text-center hover:border-violet-500/40 transition-all">
+                        <i
+                            class="fa-solid fa-cubes text-2xl text-blue-400 mb-2.5 group-hover:scale-110 transition-transform"></i>
+                        <span class="text-xs sm:text-sm font-medium text-slate-200">Docker Compose</span>
+                        <span class="text-[11px] text-slate-500 mt-0.5">Multi-Container</span>
+                    </div>
+
+                    <div x-show="activeFilter === 'all' || activeFilter === 'devops'" x-transition
+                        class="group rounded-2xl border border-slate-800 bg-slate-950/60 p-4 flex flex-col items-center justify-center text-center hover:border-violet-500/40 transition-all">
+                        <i
+                            class="fa-solid fa-dharmachakra text-2xl text-blue-500 mb-2.5 group-hover:scale-110 transition-transform"></i>
+                        <span class="text-xs sm:text-sm font-medium text-slate-200">Kubernetes</span>
+                        <span class="text-[11px] text-slate-500 mt-0.5">Orchestration</span>
+                    </div>
+
+                    <div x-show="activeFilter === 'all' || activeFilter === 'devops'" x-transition
+                        class="group rounded-2xl border border-slate-800 bg-slate-950/60 p-4 flex flex-col items-center justify-center text-center hover:border-violet-500/40 transition-all">
+                        <i
+                            class="fa-brands fa-github text-2xl text-white mb-2.5 group-hover:scale-110 transition-transform"></i>
+                        <span class="text-xs sm:text-sm font-medium text-slate-200">GitHub Actions</span>
+                        <span class="text-[11px] text-slate-500 mt-0.5">CI/CD</span>
+                    </div>
+
+                    <div x-show="activeFilter === 'all' || activeFilter === 'devops'" x-transition
+                        class="group rounded-2xl border border-slate-800 bg-slate-950/60 p-4 flex flex-col items-center justify-center text-center hover:border-violet-500/40 transition-all">
+                        <i
+                            class="fa-brands fa-gitlab text-2xl text-orange-500 mb-2.5 group-hover:scale-110 transition-transform"></i>
+                        <span class="text-xs sm:text-sm font-medium text-slate-200">GitLab CI/CD</span>
+                        <span class="text-[11px] text-slate-500 mt-0.5">CI/CD</span>
+                    </div>
+
+                    <div x-show="activeFilter === 'all' || activeFilter === 'devops'" x-transition
+                        class="group rounded-2xl border border-slate-800 bg-slate-950/60 p-4 flex flex-col items-center justify-center text-center hover:border-violet-500/40 transition-all">
+                        <i
+                            class="fa-solid fa-gears text-2xl text-red-400 mb-2.5 group-hover:scale-110 transition-transform"></i>
+                        <span class="text-xs sm:text-sm font-medium text-slate-200">Jenkins</span>
+                        <span class="text-[11px] text-slate-500 mt-0.5">Automation</span>
+                    </div>
+
+                    <div x-show="activeFilter === 'all' || activeFilter === 'devops'" x-transition
+                        class="group rounded-2xl border border-slate-800 bg-slate-950/60 p-4 flex flex-col items-center justify-center text-center hover:border-violet-500/40 transition-all">
+                        <i
+                            class="fa-solid fa-code-branch text-2xl text-purple-400 mb-2.5 group-hover:scale-110 transition-transform"></i>
+                        <span class="text-xs sm:text-sm font-medium text-slate-200">Terraform</span>
+                        <span class="text-[11px] text-slate-500 mt-0.5">IaC Basics</span>
+                    </div>
+
+                    <!-- Server & Cloud -->
+                    <div x-show="activeFilter === 'all' || activeFilter === 'infrastructure'" x-transition
+                        class="group rounded-2xl border border-slate-800 bg-slate-950/60 p-4 flex flex-col items-center justify-center text-center hover:border-amber-500/40 transition-all">
+                        <i
+                            class="fa-brands fa-linux text-2xl text-white mb-2.5 group-hover:scale-110 transition-transform"></i>
+                        <span class="text-xs sm:text-sm font-medium text-slate-200">Linux</span>
+                        <span class="text-[11px] text-slate-500 mt-0.5">OS &amp; Server</span>
+                    </div>
+
+                    <div x-show="activeFilter === 'all' || activeFilter === 'infrastructure'" x-transition
+                        class="group rounded-2xl border border-slate-800 bg-slate-950/60 p-4 flex flex-col items-center justify-center text-center hover:border-amber-500/40 transition-all">
+                        <i
+                            class="fa-solid fa-server text-2xl text-emerald-400 mb-2.5 group-hover:scale-110 transition-transform"></i>
+                        <span class="text-xs sm:text-sm font-medium text-slate-200">Nginx</span>
+                        <span class="text-[11px] text-slate-500 mt-0.5">Reverse Proxy</span>
+                    </div>
+
+                    <div x-show="activeFilter === 'all' || activeFilter === 'infrastructure'" x-transition
+                        class="group rounded-2xl border border-slate-800 bg-slate-950/60 p-4 flex flex-col items-center justify-center text-center hover:border-amber-500/40 transition-all">
+                        <i
+                            class="fa-brands fa-aws text-2xl text-amber-400 mb-2.5 group-hover:scale-110 transition-transform"></i>
+                        <span class="text-xs sm:text-sm font-medium text-slate-200">AWS</span>
+                        <span class="text-[11px] text-slate-500 mt-0.5">Cloud Basics</span>
+                    </div>
+
+                    <div x-show="activeFilter === 'all' || activeFilter === 'infrastructure'" x-transition
+                        class="group rounded-2xl border border-slate-800 bg-slate-950/60 p-4 flex flex-col items-center justify-center text-center hover:border-amber-500/40 transition-all">
+                        <i
+                            class="fa-brands fa-google text-2xl text-blue-400 mb-2.5 group-hover:scale-110 transition-transform"></i>
+                        <span class="text-xs sm:text-sm font-medium text-slate-200">GCP</span>
+                        <span class="text-[11px] text-slate-500 mt-0.5">Cloud Basics</span>
+                    </div>
+
+                    <div x-show="activeFilter === 'all' || activeFilter === 'infrastructure'" x-transition
+                        class="group rounded-2xl border border-slate-800 bg-slate-950/60 p-4 flex flex-col items-center justify-center text-center hover:border-amber-500/40 transition-all">
+                        <i
+                            class="fa-brands fa-git-alt text-2xl text-orange-500 mb-2.5 group-hover:scale-110 transition-transform"></i>
+                        <span class="text-xs sm:text-sm font-medium text-slate-200">Git</span>
+                        <span class="text-[11px] text-slate-500 mt-0.5">Version Control</span>
+                    </div>
+
+                    <div x-show="activeFilter === 'all' || activeFilter === 'infrastructure'" x-transition
+                        class="group rounded-2xl border border-slate-800 bg-slate-950/60 p-4 flex flex-col items-center justify-center text-center hover:border-amber-500/40 transition-all">
+                        <i
+                            class="fa-solid fa-shield-halved text-2xl text-cyan-400 mb-2.5 group-hover:scale-110 transition-transform"></i>
+                        <span class="text-xs sm:text-sm font-medium text-slate-200">SSL / TLS</span>
+                        <span class="text-[11px] text-slate-500 mt-0.5">Let's Encrypt</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="scroll-mt-28 mb-20">
+            <div class="flex items-end justify-between gap-4 mb-6">
+                <div>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-white">Experience</h2>
+                    <p class="text-slate-400 text-sm mt-1">
+                        Professional employment and independent freelance projects.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Work Experience -->
+            <div class="mb-10">
+                <div class="flex items-center gap-2 mb-4">
+                    <i class="fa-solid fa-briefcase text-cyan-400 text-sm"></i>
+                    <h3 class="text-sm font-mono uppercase tracking-wider text-slate-300">Work Experience</h3>
+                </div>
+
+                <div class="space-y-5">
+                    <!-- PT KERESAHAN SISTEM DIGITAL -->
+                    <div class="glass rounded-2xl border border-slate-800 p-6">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                            <div>
+                                <h4 class="text-lg font-semibold text-white">DevOps Engineer &amp; Full-Stack Developer
+                                </h4>
+                                <p class="text-sm text-cyan-400">PT KERESAHAN SISTEM DIGITAL · Remote</p>
                             </div>
-                            <div class="order-2 text-left">
-                                <div class="mb-5">
-                                    <div
-                                        class="mb-3 inline-flex items-center gap-2 rounded-full border border-orange-900/60 bg-orange-500/10 px-3 py-1.5 text-xs font-medium text-orange-400">
-                                        <span class="h-1.5 w-1.5 rounded-full bg-orange-500"></span>
-                                        Infrastructure
-                                    </div>
-                                    <h3 class="text-xl sm:text-2xl font-bold tracking-tight text-white">Infrastructure &
-                                        Monitoring</h3>
-                                    <p class="mt-2 max-w-md text-sm leading-6 text-slate-400">Tools for managing
-                                        servers, reverse proxies, version control, monitoring, and observability.</p>
-                                </div>
-                                <div class="flex flex-wrap gap-2">
-                                    <span class="skill"><i class="fa-solid fa-server text-green-500"></i> Nginx</span>
-                                    <span class="skill"><i class="fa-solid fa-chart-line text-orange-500"></i>
-                                        Prometheus</span>
-                                    <span class="skill"><i class="fa-solid fa-chart-area text-orange-500"></i>
-                                        Grafana</span>
-                                    <span class="skill"><i class="fa-brands fa-git-alt text-orange-500"></i> Git</span>
-                                    <span class="skill"><i class="fa-brands fa-github text-white"></i> GitHub</span>
-                                </div>
-                            </div>
+                            <span
+                                class="font-mono text-xs text-cyan-300 bg-cyan-500/10 border border-cyan-500/30 rounded-full px-3 py-1">
+                                Nov 2026 – Present
+                            </span>
                         </div>
+                        <ul class="text-xs sm:text-sm text-slate-400 space-y-2 leading-relaxed list-disc pl-4">
+                            <li>Building GitHub Actions CI/CD workflows (CI build &amp; push multi-arch images to GHCR
+                                with Buildx and GHA cache, chained to reusable CD workflows over SSH) and deploying
+                                Kubernetes manifests on MicroK8s across <code>app-pos-dev</code>,
+                                <code>app-pos-prod</code>, <code>app-kos</code>, and <code>db-app</code>.
+                            </li>
+                            <li>Managing deployments, services, ConfigMaps, PVCs, Ingress with Let's Encrypt, queue
+                                workers, schedulers, socket servers, face-recognition services, PostgreSQL
+                                StatefulSets/backup CronJobs, Redis, and SOPS-encrypted secrets
+                                (<code>.enc.yaml</code>).</li>
+                            <li>Building requested modules from ERD specifications, fixing bugs, and shipping features
+                                across the POS stack (React frontend, PHP backend, PostgreSQL, Redis) and boarding house
+                                management app (PHP and Vue.js).</li>
+                            <li>Collaborating with technical teammates on deployments, executing Jira tasks, and
+                                coordinating closely with QA engineers on feature verification and releases.</li>
+                        </ul>
+                    </div>
+
+                    <!-- PT. Jasamedika Saranatama -->
+                    <!-- PT. Jasamedika Saranatama -->
+                    <div class="glass rounded-2xl border border-slate-800 p-6">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                            <div>
+                                <h4 class="text-lg font-semibold text-white">Analyst Programmer Site</h4>
+                                <p class="text-sm text-violet-400">PT. Jasamedika Saranatama · RSUP Fatmawati &amp; RS
+                                    Brawijaya</p>
+                            </div>
+                            <span
+                                class="font-mono text-xs text-slate-400 bg-slate-900 border border-slate-800 rounded-full px-3 py-1">
+                                May 2024 – Dec 2025
+                            </span>
+                        </div>
+                        <ul class="text-xs sm:text-sm text-slate-400 space-y-2 leading-relaxed list-disc pl-4">
+                            <li>Developed and maintained a Hospital Management Information System (SIMRS) built with PHP
+                                (Laravel) and Vue.js across RSUP Fatmawati and RS Brawijaya.</li>
+                            <li>Analyzed hospital user requirements and translated them into system features and
+                                workflow improvements.</li>
+                            <li>Optimized database queries to improve overall system responsiveness and performance.
+                            </li>
+                            <li>Handled troubleshooting, provided technical support to users, wrote technical
+                                documentation, and conducted user training for system adoption.</li>
+                            <li>Collaborated closely with the implementation team to resolve issues, handle user
+                                requests, and support smooth rollouts.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Freelance Experience -->
+            <div>
+                <div class="flex items-center gap-2 mb-4">
+                    <i class="fa-solid fa-laptop-code text-emerald-400 text-sm"></i>
+                    <h3 class="text-sm font-mono uppercase tracking-wider text-slate-300">Freelance Experience</h3>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                    <!-- CoffeeHunter -->
+                    <div class="glass rounded-2xl border border-slate-800 p-6">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                            <div>
+                                <h4 class="text-lg font-semibold text-white">DevOps Engineer — CoffeeHunter</h4>
+                                <p class="text-sm text-blue-400">Freelance Project</p>
+                            </div>
+                            <span
+                                class="font-mono text-xs text-slate-400 bg-slate-900 border border-slate-800 rounded-full px-3 py-1">
+                                Jul 2026
+                            </span>
+                        </div>
+                        <ul class="text-xs sm:text-sm text-slate-400 space-y-2 leading-relaxed list-disc pl-4">
+                            <li>Deployed a Flask and MySQL application onto a Linux VPS using Docker and Docker Compose.
+                            </li>
+                            <li>Configured Nginx as a reverse proxy along with Let's Encrypt SSL/TLS for secure HTTPS
+                                access.</li>
+                            <li>Managed containers, database services, networking, and production server configurations.
+                            </li>
+                            <li>Collaborated closely with the application developers to ensure smooth, accurate, and
+                                fast deployments.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Aplikasi PPDB -->
+                    <div class="glass rounded-2xl border border-slate-800 p-6">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                            <div>
+                                <h4 class="text-lg font-semibold text-white">Full-Stack Web Developer — Aplikasi PPDB
+                                </h4>
+                                <p class="text-sm text-emerald-400">Freelance Project</p>
+                            </div>
+                            <span
+                                class="font-mono text-xs text-slate-400 bg-slate-900 border border-slate-800 rounded-full px-3 py-1">
+                                Apr 2025
+                            </span>
+                        </div>
+                        <ul class="text-xs sm:text-sm text-slate-400 space-y-2 leading-relaxed list-disc pl-4">
+                            <li>Built a web-based student admissions system (PPDB) using Laravel, PostgreSQL, and
+                                Tailwind CSS.</li>
+                            <li>Developed backend and frontend features tailored to application requirements.</li>
+                            <li>Designed and managed the database schema and tables in PostgreSQL.</li>
+                            <li>Integrated the Midtrans Payment Gateway to support online registration payment
+                                transactions.</li>
+                            <li>Implemented REST APIs and connected backend logic with the frontend interface.</li>
+                            <li>Held meetings with the team and client to align development progress with evolving
+                                requirements.</li>
+                        </ul>
                     </div>
                 </div>
             </div>
@@ -467,15 +936,13 @@
                 :class="theme === 'light' ? 'border-slate-300 bg-white/90 shadow-slate-200/50' : 'border-slate-800 bg-slate-900/60 shadow-black/40'"
                 x-data="{ tooltip: '' }">
 
+                <!-- Window Header -->
                 <div class="flex items-center justify-between px-5 py-3.5 border-b select-none transition-colors duration-300"
                     :class="theme === 'light' ? 'bg-cyan-500 border-slate-200 text-white' : 'bg-slate-900/90 border-slate-800/80 text-slate-400'">
                     <div class="flex items-center gap-2">
-                        <span
-                            class="w-3 h-3 rounded-full bg-red-500/80 hover:bg-red-500 transition cursor-pointer"></span>
-                        <span
-                            class="w-3 h-3 rounded-full bg-yellow-500/80 hover:bg-yellow-500 transition cursor-pointer"></span>
-                        <span
-                            class="w-3 h-3 rounded-full bg-green-500/80 hover:bg-green-500 transition cursor-pointer"></span>
+                        <span class="w-3 h-3 rounded-full bg-red-500/80 hover:bg-red-500 transition"></span>
+                        <span class="w-3 h-3 rounded-full bg-yellow-500/80 hover:bg-yellow-500 transition"></span>
+                        <span class="w-3 h-3 rounded-full bg-green-500/80 hover:bg-green-500 transition"></span>
                     </div>
                     <div class="hidden sm:block font-mono text-xs tracking-wide"
                         :class="theme === 'light' ? 'text-white font-medium' : 'text-slate-400'">
@@ -485,27 +952,31 @@
                 </div>
 
                 <div class="p-5 sm:p-8">
-
+                    <!-- Loading State -->
                     <div x-show="isLoadingContributions" class="py-16 text-center font-mono text-xs text-slate-500">
-                        <i class="fa-solid fa-spinner fa-spin text-cyan-500 dark:text-cyan-400 text-lg mb-2"></i>
+                        <i class="fa-solid fa-spinner fa-spin text-cyan-500 text-lg mb-2"></i>
                         <p>Loading contribution data...</p>
                     </div>
 
+                    <!-- Main Content -->
                     <div x-show="!isLoadingContributions"
                         class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
 
+                        <!-- Contribution Graph -->
                         <div class="w-full flex-1 overflow-x-auto pb-3 no-scrollbar">
                             <div class="flex flex-col w-full min-w-[700px]">
 
+                                <!-- Month Labels -->
                                 <div class="flex justify-between text-[10px] font-mono mb-2 pl-7 pr-2 transition-colors duration-300"
                                     :class="theme === 'light' ? 'text-slate-600' : 'text-slate-400'">
                                     <template x-for="(week, index) in contributionWeeks" :key="index">
-                                        <div class="text-left overflow-visible whitespace-nowrap">
+                                        <div class="flex-1 min-w-0 text-left overflow-visible whitespace-nowrap">
                                             <span x-text="week.monthLabel" class="inline-block"></span>
                                         </div>
                                     </template>
                                 </div>
 
+                                <!-- Days + Grid -->
                                 <div class="flex items-start gap-2">
                                     <div
                                         class="flex flex-col justify-between text-[10px] font-mono h-[92px] pr-2 select-none shrink-0 text-slate-500">
@@ -523,13 +994,12 @@
                                             <div class="flex flex-col gap-[3px] flex-1">
                                                 <template x-for="(day, dayIndex) in week.days" :key="dayIndex">
                                                     <div @mouseenter="!day.isEmpty && (tooltip = `${day.count} contributions on ${day.date}`)"
-                                                        @mouseleave="tooltip = ''" :class="day.isEmpty 
-                                                            ? 'opacity-0 pointer-events-none' 
-                                                            : (day.level === 0 
-                                                                ? (theme === 'light' ? 'bg-white border border-slate-200' : getContributionColor(day.level)) 
-                                                                : getContributionColor(day.level))"
-                                                        class="w-full aspect-square rounded-[2px] transition-all duration-150"
-                                                        :style="day.isEmpty ? '' : 'cursor: pointer;'">
+                                                        @mouseleave="tooltip = ''" :class="day.isEmpty
+                                                    ? 'opacity-0 pointer-events-none'
+                                                    : (day.level === 0
+                                                        ? (theme === 'light' ? 'bg-white border border-slate-200 cursor-pointer' : `${getContributionColor(day.level)} cursor-pointer`)
+                                                        : `${getContributionColor(day.level)} cursor-pointer`)"
+                                                        class="w-full aspect-square rounded-[2px] transition-all duration-150 hover:scale-125">
                                                     </div>
                                                 </template>
                                             </div>
@@ -540,22 +1010,23 @@
                             </div>
                         </div>
 
-                        <div
-                            class="flex flex-wrap lg:flex-col gap-1.5 shrink-0 w-full lg:w-auto border-t lg:border-t-0 lg:border-l border-slate-200 dark:border-slate-800/80 pt-4 lg:pt-0 lg:pl-6 justify-start lg:justify-center transition-colors duration-300">
+                        <!-- Year Filter Buttons -->
+                        <div class="flex flex-wrap lg:flex-col gap-1.5 shrink-0 w-full lg:w-auto border-t lg:border-t-0 lg:border-l pt-4 lg:pt-0 lg:pl-6 justify-start lg:justify-center transition-colors duration-300"
+                            :class="theme === 'light' ? 'border-slate-200' : 'border-slate-800/80'">
                             <button type="button" @click="fetchGitHubContributions('last')"
-                                class="px-3 py-1.5 rounded-xl text-xs font-mono transition-all text-left"
-                                :class="selectedYear === 'last' 
-                                    ? 'bg-cyan-500 text-slate-950 font-bold shadow-lg shadow-cyan-500/20' 
-                                    : (theme === 'light' ? 'bg-slate-100 text-slate-700 hover:bg-slate-200' : 'bg-slate-900/60 text-slate-400 hover:text-white hover:bg-slate-800')">
+                                class="px-3 py-1.5 rounded-xl text-xs font-mono transition-all text-left cursor-pointer"
+                                :class="selectedYear === 'last'
+                            ? 'bg-cyan-500 text-slate-950 font-bold shadow-lg shadow-cyan-500/20'
+                            : (theme === 'light' ? 'bg-slate-100 text-slate-700 hover:bg-slate-200' : 'bg-slate-900/60 text-slate-400 hover:text-white hover:bg-slate-800')">
                                 Last Year
                             </button>
 
                             <template x-for="year in availableYears" :key="year">
                                 <button type="button" @click="fetchGitHubContributions(year)"
-                                    class="px-3 py-1.5 rounded-xl text-xs font-mono transition-all text-left"
-                                    :class="selectedYear === year 
-                                        ? 'bg-cyan-500 text-slate-950 font-bold shadow-lg shadow-cyan-500/20' 
-                                        : (theme === 'light' ? 'bg-slate-100 text-slate-700 hover:bg-slate-200' : 'bg-slate-900/60 text-slate-400 hover:text-white hover:bg-slate-800')"
+                                    class="px-3 py-1.5 rounded-xl text-xs font-mono transition-all text-left cursor-pointer"
+                                    :class="selectedYear === year
+                                ? 'bg-cyan-500 text-slate-950 font-bold shadow-lg shadow-cyan-500/20'
+                                : (theme === 'light' ? 'bg-slate-100 text-slate-700 hover:bg-slate-200' : 'bg-slate-900/60 text-slate-400 hover:text-white hover:bg-slate-800')"
                                     x-text="year">
                                 </button>
                             </template>
@@ -563,8 +1034,15 @@
 
                     </div>
 
+                    <!-- Footer: Tooltip / Info & Color Legend -->
                     <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center text-xs mt-6 gap-3 pt-4 border-t transition-colors duration-300"
                         :class="theme === 'light' ? 'border-slate-200 text-slate-600' : 'border-slate-800/60 text-slate-400'">
+
+                        <div class="font-mono text-xs min-h-[18px] flex items-center">
+                            <span x-show="tooltip" x-text="tooltip" class="text-cyan-500 font-medium"></span>
+                            <span x-show="!tooltip"
+                                x-text="typeof totalContributions !== 'undefined' && totalContributions !== null ? `${totalContributions} contributions in selected period` : 'Hover over a square to inspect contribution details'"></span>
+                        </div>
 
                         <div class="flex items-center gap-2 shrink-0">
                             <span>Less</span>
@@ -582,12 +1060,11 @@
                     </div>
 
                 </div>
-
             </div>
         </section>
 
         <!-- ================= PROJECT & DOCUMENTATION (section sendiri) ================= -->
-        <p class="font-mono text-xs text-cyan-400 mb-2">&gt; Projects & Documentation</p>
+        <!-- <p class="font-mono text-xs text-cyan-400 mb-2">&gt; Projects & Documentation</p> -->
         <section id="projects-section" x-data="{ sidebarMobileOpen: false }"
             class="scroll-mt-28 mb-20 relative overflow-hidden rounded-[2.5rem] border border-slate-800/80 bg-slate-900/60 backdrop-blur-xl py-6 sm:py-8">
 
@@ -631,10 +1108,10 @@
                         <!-- Drawer Header -->
                         <div class="flex items-center justify-between pb-4 border-b mb-5"
                             :class="theme === 'light' ? 'border-slate-200' : 'border-slate-800'">
-                            <span class="font-mono text-xs font-semibold uppercase tracking-wider"
+                            <!-- <span class="font-mono text-xs font-semibold uppercase tracking-wider"
                                 :class="theme === 'light' ? 'text-cyan-600' : 'text-cyan-400'">
                                 &gt; Categories
-                            </span>
+                            </span> -->
                             <button type="button" @click="sidebarMobileOpen = false" aria-label="Close menu"
                                 class="w-8 h-8 rounded-lg flex items-center justify-center transition" :class="theme === 'light'
                                     ? 'text-slate-500 hover:text-slate-900 hover:bg-slate-100'
@@ -804,6 +1281,16 @@
                                         <article
                                             class="group relative overflow-hidden shrink-0 rounded-2xl border border-slate-800 bg-slate-950/50 p-5 transition-all duration-300 hover:-translate-y-1 hover:border-slate-700 hover:shadow-xl"
                                             :class="project.borderColor">
+
+                                            <!-- Gambar Project -->
+                                            <template x-if="project.image">
+                                                <div
+                                                    class="mb-4 overflow-hidden rounded-xl border border-slate-800 bg-slate-900">
+                                                    <img :src="project.image" :alt="project.title" loading="lazy"
+                                                        class="w-full h-44 sm:h-52 object-cover transition-transform duration-300 group-hover:scale-105">
+                                                </div>
+                                            </template>
+
                                             <div class="flex items-start justify-between gap-3">
                                                 <span
                                                     class="inline-flex items-center rounded-full px-2.5 py-1 text-xs font-semibold"
@@ -1329,7 +1816,7 @@
 
         <!-- CERTIFICATES -->
         <section id="certificates" class="scroll-mt-28 my-20">
-            <p class="font-mono text-xs text-cyan-400 mb-2">&gt; Certificate</p>
+            <!-- <p class="font-mono text-xs text-cyan-400 mb-2">&gt; Certificate</p> -->
             <div class="max-w-3xl mx-auto text-center mb-10 sm:mb-14">
                 <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-white">
                     Certificates & <span class="gradient-text">Achievements</span>
@@ -1498,7 +1985,116 @@
                 </div>
             </div>
         </section>
+        <section id="contact" x-data="{
+        copiedEmail: false,
+        copiedWa: false,
+        async copyText(text, target) {
+            try {
+                if (navigator.clipboard && window.isSecureContext) {
+                    await navigator.clipboard.writeText(text);
+                } else {
+                    const input = document.createElement('input');
+                    input.value = text;
+                    document.body.appendChild(input);
+                    input.select();
+                    document.execCommand('copy');
+                    document.body.removeChild(input);
+                }
 
+                if (target === 'email') {
+                    this.copiedEmail = true;
+                    setTimeout(() => (this.copiedEmail = false), 2000);
+                } else if (target === 'wa') {
+                    this.copiedWa = true;
+                    setTimeout(() => (this.copiedWa = false), 2000);
+                }
+            } catch (err) {
+                console.error('Gagal menyalin teks:', err);
+            }
+        }
+    }" class="scroll-mt-28 mb-20">
+            <div class="glass rounded-[2.5rem] border border-slate-800/80 bg-slate-900/60 backdrop-blur-xl p-6 sm:p-10">
+                <!-- Header -->
+                <div class="max-w-2xl mx-auto text-center mb-10">
+                    <span class="font-mono text-xs uppercase tracking-wider text-cyan-400">Contact</span>
+                    <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-white mt-2">
+                        Get in <span class="gradient-text">Touch</span>
+                    </h2>
+                    <p class="text-slate-400 mt-3 text-sm sm:text-base leading-relaxed">
+                        Open for full-stack development, DevOps, infrastructure, or freelance project discussions.
+                    </p>
+                </div>
+
+                <!-- Contact Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-5 max-w-4xl mx-auto">
+                    <!-- Email Card -->
+                    <div
+                        class="rounded-2xl border border-slate-800 bg-slate-950/50 p-5 sm:p-6 flex flex-col justify-between gap-4">
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="shrink-0 w-11 h-11 rounded-xl bg-cyan-400/10 border border-cyan-400/20 flex items-center justify-center text-cyan-400">
+                                <i class="fa-regular fa-envelope text-lg"></i>
+                            </div>
+                            <div class="min-w-0">
+                                <p class="text-xs font-mono uppercase tracking-wider text-slate-500">Email</p>
+                                <a href="mailto:piyoaswandi@gmail.com"
+                                    class="mt-1 block text-sm sm:text-base font-semibold text-white hover:text-cyan-300 transition break-all">
+                                    piyoaswandi@gmail.com
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-2 pt-1">
+                            <button type="button" @click="copyText('piyoaswandi@gmail.com', 'email')"
+                                class="inline-flex items-center gap-2 rounded-xl border border-slate-700 bg-slate-900/80 px-3.5 py-2 text-xs font-semibold text-slate-200 hover:border-cyan-400/40 hover:text-cyan-300 transition cursor-pointer">
+                                <i
+                                    :class="copiedEmail ? 'fa-solid fa-check text-emerald-400' : 'fa-regular fa-copy text-cyan-400'"></i>
+                                <span x-text="copiedEmail ? 'Copied!' : 'Copy Email'"></span>
+                            </button>
+
+                            <a href="mailto:piyoaswandi@gmail.com"
+                                class="inline-flex items-center gap-2 rounded-xl bg-cyan-400/10 border border-cyan-400/20 px-3.5 py-2 text-xs font-semibold text-cyan-300 hover:bg-cyan-400/20 transition">
+                                <i class="fa-solid fa-arrow-up-right-from-square text-[11px]"></i>
+                                <span>Send Mail</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- WhatsApp Card -->
+                    <div
+                        class="rounded-2xl border border-slate-800 bg-slate-950/50 p-5 sm:p-6 flex flex-col justify-between gap-4">
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="shrink-0 w-11 h-11 rounded-xl bg-emerald-400/10 border border-emerald-400/20 flex items-center justify-center text-emerald-400">
+                                <i class="fa-brands fa-whatsapp text-xl"></i>
+                            </div>
+                            <div class="min-w-0">
+                                <p class="text-xs font-mono uppercase tracking-wider text-slate-500">WhatsApp</p>
+                                <a href="https://wa.me/6285770485606" target="_blank" rel="noopener noreferrer"
+                                    class="mt-1 block text-sm sm:text-base font-semibold text-white hover:text-emerald-300 transition font-mono">
+                                    085770485606
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-2 pt-1">
+                            <button type="button" @click="copyText('085770485606', 'wa')"
+                                class="inline-flex items-center gap-2 rounded-xl border border-slate-700 bg-slate-900/80 px-3.5 py-2 text-xs font-semibold text-slate-200 hover:border-emerald-400/40 hover:text-emerald-300 transition cursor-pointer">
+                                <i
+                                    :class="copiedWa ? 'fa-solid fa-check text-emerald-400' : 'fa-regular fa-copy text-emerald-400'"></i>
+                                <span x-text="copiedWa ? 'Copied!' : 'Copy Number'"></span>
+                            </button>
+
+                            <a href="https://wa.me/6285770485606" target="_blank" rel="noopener noreferrer"
+                                class="inline-flex items-center gap-2 rounded-xl bg-emerald-400/10 border border-emerald-400/20 px-3.5 py-2 text-xs font-semibold text-emerald-300 hover:bg-emerald-400/20 transition">
+                                <i class="fa-solid fa-arrow-up-right-from-square text-[11px]"></i>
+                                <span>Chat WA</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
         <!-- FOOTER -->
         <footer
             class="relative overflow-hidden border-t border-slate-800/80 pt-16 pb-40 sm:pb-48 md:pb-36 lg:pb-44 mt-24">
